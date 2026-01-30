@@ -1,0 +1,12 @@
+.container {
+background-color: grey;
+border: 3px black;
+width:70%;
+margin: 10px auto;
+padding: 20px
+
+    background-image: url(maths.jpg);
+     background-size: cover;     
+    background-position: center;
+
+}
